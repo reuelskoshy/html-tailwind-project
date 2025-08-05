@@ -1,0 +1,15 @@
+{
+  "name": "html-tailwind-project",
+  "version": "1.0.0",
+  "description": "A project using HTML and Tailwind CSS for styling.",
+  "main": "js/main.js",
+  "scripts": {
+    "build": "tailwindcss build css/styles.css -o css/output.css",
+    "watch": "tailwindcss build css/styles.css -o css/output.css --watch"
+  },
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {
+    "tailwindcss": "^2.2.19"
+  }
+}
